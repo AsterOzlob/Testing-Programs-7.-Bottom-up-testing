@@ -1,0 +1,117 @@
+@page
+@model DiagramsModel
+@{
+    ViewData["Title"] = "Блок-схемы программы";
+}
+
+<div class="container">
+    <h1>Блок-схемы программы и функций</h1>
+    
+    <div class="row mt-4">
+        <div class="col-12 mb-4">
+            <h3>Основная программа</h3>
+            <div class="border p-4 text-center bg-light">
+                <img src="~/images/program_flowchart.png" alt="Блок-схема основной программы" class="img-fluid" style="max-height: 500px;">
+                <p class="mt-2">Рис. 1 - Блок-схема основной программы</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row mt-4">
+        <div class="col-12 mb-4">
+            <h3>Дерево модулей</h3>
+            <div class="border p-4 text-center bg-light">
+                <img src="~/images/tree.png" alt="Блок-схема основной программы" class="img-fluid" style="max-height: 500px;">
+                <p class="mt-2">Рис. 1 - Дерево модулей</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <h4>M1: Эталонная</h4>
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    Эталонная реализация
+                </div>
+                <div class="card-body text-center">
+                    <img src="~/images/function1_reference.png" alt="Функция 1 - Эталонная" class="img-fluid" style="max-height: 400px;">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <h4>М1: Фактическая</h4>
+            <div class="card">
+                <div class="card-header bg-danger text-white">
+                    Неэталонная реализация
+                </div>
+                <div class="card-body text-center">
+                    <img src="~/images/function1_faulty.png" alt="Функция 1 - Неэталонная" class="img-fluid" style="max-height: 400px;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <h4>М2: Эталонная</h4>
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    Эталонная реализация
+                </div>
+                <div class="card-body text-center">
+                    <img src="~/images/function2_reference.png" alt="Функция 2 - Эталонная" class="img-fluid" style="max-height: 400px;">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <h4>М2: Фактическая</h4>
+            <div class="card">
+                <div class="card-header bg-danger text-white">
+                    Неэталонная реализация
+                </div>
+                <div class="card-body text-center">
+                    <img src="~/images/function2_faulty.png" alt="Функция 2 - Неэталонная" class="img-fluid" style="max-height: 400px;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <h4>М3: Эталонная</h4>
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    Эталонная реализация
+                </div>
+                <div class="card-body text-center">
+                    <img src="~/images/function3_reference.png" alt="Функция 3 - Эталонная" class="img-fluid" style="max-height: 400px;">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <h4>М3: Фактическая</h4>
+            <div class="card">
+                <div class="card-header bg-danger text-white">
+                    Неэталонная реализация
+                </div>
+                <div class="card-body text-center">
+                    <img src="~/images/function3_faulty.png" alt="Функция 3 - Неэталонная" class="img-fluid" style="max-height: 400px;">
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="alert alert-info">
+                <h5>Описание ошибок в неэталонных реализациях:</h5>
+                <ul>
+                    <li><strong>М1 (FindMinAbsolute)</strong>: Не берет модуль элементов при сравнении, сравнивает исходные значения вместо модулей</li>
+                    <li><strong>М2 (SumAbsoluteAfterFirstZero)</strong>: Не проверяет случай отсутствия нулевых элементов и не берет модуль при суммировании</li>
+                    <li><strong>М3 (RearrangeArray)</strong>: Сортирует по четности значений элементов вместо четности их позиций в массиве</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
